@@ -1,10 +1,9 @@
 import Container from "@/components/Container";
 import { IProductItem } from "@/components/ProductItem";
 
-
 interface IProductPageProps {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{}>;
+  searchParams: Promise<"">;
 }
 async function Product({ params }: IProductPageProps) {
   const {id} = await params;
